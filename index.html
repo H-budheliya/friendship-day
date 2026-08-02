@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Happy Friendship Day ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= BACKGROUND LAYERS ================= -->
+  <div class="bg-gradient"></div>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+
+  <canvas id="starCanvas"></canvas>
+
+  <div id="floatingGlassCircles" class="glass-circles"></div>
+  <div id="floatingHearts" class="floating-hearts"></div>
+  <div id="confettiLayer" class="confetti-layer"></div>
+  <div id="cursorParticles" class="cursor-particles"></div>
+
+  <!-- ================= SCREEN 1 : LANDING ================= -->
+  <main id="landingScreen" class="screen landing-screen">
+    <section class="card landing-card">
+      <div class="card-glow"></div>
+
+      <p class="eyebrow">✨ A little something, just for you ✨</p>
+
+      <h1 class="title">
+        Happy Friendship <span class="nowrap">Day <span class="heart-emoji">❤️</span></span>
+      </h1>
+
+      <p class="subtitle">Someone has made something special for you...</p>
+
+      <div class="input-group" id="inputGroup">
+        <label for="nameInput" class="input-label">Enter Your Name</label>
+        <input
+          type="text"
+          id="nameInput"
+          class="name-input"
+          placeholder="Type your beautiful name..."
+          autocomplete="off"
+          maxlength="40"
+        />
+        <p class="input-error" id="inputError">Please enter your name ❤️</p>
+      </div>
+
+      <button id="openSurpriseBtn" class="btn btn-primary">
+        <span>Open My Surprise</span>
+        <span class="btn-sparkle">✨</span>
+      </button>
+    </section>
+  </main>
+
+  <!-- ================= SCREEN 2 : SURPRISE ================= -->
+  <main id="surpriseScreen" class="screen surprise-screen hidden">
+
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music note animation" title="✨ just for the vibe">
+      <span class="music-note">♪</span>
+    </button>
+
+    <section class="card surprise-card">
+      <div class="card-glow"></div>
+
+      <div class="typing-wrapper">
+        <p id="typingText" class="typing-text" aria-live="polite"></p>
+        <span id="typingCursor" class="typing-cursor">|</span>
+      </div>
+
+      <div id="heartReveal" class="heart-reveal hidden">
+        <div class="glow-heart">
+          <span class="glow-heart__emoji">❤️</span>
+          <div class="glow-heart__ring"></div>
+        </div>
+        <p class="forever-text">Forever Best Friends <span class="infinity">♾️</span></p>
+
+        <div class="action-buttons">
+          <button id="readAgainBtn" class="btn btn-ghost">Read Again ↺</button>
+          <button id="wishBtn" class="btn btn-primary">Make a Wish ✨</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= CREATOR CREDIT ================= -->
+  <div class="creator-credit" id="creatorCredit">
+    <span>✨ Created by Harsh Budheliya</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
